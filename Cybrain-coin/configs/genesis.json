@@ -1,0 +1,19 @@
+{
+  "chain_name": "Cyrian-Core-Mainnet",
+  "timestamp": "2025-09-04T00:00:00Z",
+  "reward_halving_interval_years": 4,
+  "difficulty_increase_factor_per_year": 1.25,
+  "initial_block_reward": 50,
+  "total_supply_fixed": 15000000000,
+  "block_time_seconds": 10,
+  "privacy_policy": {
+    "stealth_addresses": true,
+    "ring_signatures": true,
+    "zk_proofs": true
+  },
+  "network": {
+    "peer_encryption": "TLS+libsodium",
+    "peer_discovery": "DHT",
+    "anti_sybil": true
+  }
+}
